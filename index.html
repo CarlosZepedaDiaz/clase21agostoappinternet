@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa de Desarrollo Frontend</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>🚀 Guía Completa de Desarrollo Frontend</h1>
+        <p>Aprende HTML, CSS y JavaScript con ejemplos prácticos</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li class="nav-dropdown">
+                <a href="#" class="dropdown-toggle">📄 HTML & Estructura <span class="arrow">▼</span></a>
+                <ul class="dropdown-menu">
+                    <li><a href="#html-semantic-section">HTML Semántico</a></li>
+                    <li><a href="#navbar-section">Navegación</a></li>
+                    <li><a href="#forms-section">Formularios</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="dropdown-toggle">🎨 CSS & Estilos <span class="arrow">▼</span></a>
+                <ul class="dropdown-menu">
+                    <li><a href="#layouts-section">Layouts</a></li>
+                    <li><a href="#css-advanced-section">CSS Avanzado</a></li>
+                    <li><a href="#css-methodologies-section">Metodologías CSS</a></li>
+                    <li><a href="#responsive-section">Responsive</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="dropdown-toggle">⚡ JavaScript <span class="arrow">▼</span></a>
+                <ul class="dropdown-menu">
+                    <li><a href="#js-section">JavaScript Básico</a></li>
+                    <li><a href="#js-modern-section">JS Moderno (ES6+)</a></li>
+                    <li><a href="#browser-apis-section">APIs del Navegador</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="dropdown-toggle">🔧 Desarrollo <span class="arrow">▼</span></a>
+                <ul class="dropdown-menu">
+                    <li><a href="#accessibility-section">Accesibilidad</a></li>
+                    <li><a href="#performance-section">Performance</a></li>
+                    <li><a href="#dev-tools-section">Herramientas</a></li>
+                    <li><a href="#testing-debugging-section">Testing & Debug</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Sección de HTML Semántico -->
+        <section id="html-semantic-section" class="content-section">
+            <h2>🏗️ HTML Semántico y Elementos Avanzados</h2>
+            <div class="explanation">
+                <h3>¿Qué es HTML Semántico?</h3>
+                <p>HTML semántico utiliza elementos que tienen significado específico, mejorando la accesibilidad, SEO y mantenibilidad del código.</p>
+                
+                <h4>Elementos semánticos principales:</h4>
+                <ul>
+                    <li><strong>&lt;header&gt;:</strong> Encabezado de página o sección</li>
+                    <li><strong>&lt;nav&gt;:</strong> Navegación principal</li>
+                    <li><strong>&lt;main&gt;:</strong> Contenido principal</li>
+                    <li><strong>&lt;article&gt;:</strong> Contenido independiente</li>
+                    <li><strong>&lt;section&gt;:</strong> Sección temática</li>
+                    <li><strong>&lt;aside&gt;:</strong> Contenido relacionado</li>
+                    <li><strong>&lt;footer&gt;:</strong> Pie de página</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplo de Estructura Semántica:</h3>
+                <div class="demo-box">
+                    <div class="semantic-demo">
+                        <header class="demo-header">Header - Encabezado</header>
+                        <nav class="demo-nav">Nav - Navegación</nav>
+                        <main class="demo-main">
+                            <article class="demo-article">
+                                <h3>Article - Artículo</h3>
+                                <p>Contenido principal del artículo</p>
+                            </article>
+                            <aside class="demo-aside">Aside - Barra lateral</aside>
+                        </main>
+                        <footer class="demo-footer">Footer - Pie de página</footer>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código HTML Semántico:</h3>
+                <pre><code class="language-html">&lt;!-- Estructura semántica completa --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Mi Sitio Web&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Encabezado principal --&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Mi Sitio Web&lt;/h1&gt;
+        &lt;p&gt;Descripción del sitio&lt;/p&gt;
+    &lt;/header&gt;
+    
+    &lt;!-- Navegación principal --&gt;
+    &lt;nav&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;a href="#inicio"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#servicios"&gt;Servicios&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#contacto"&gt;Contacto&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/nav&gt;
+    
+    &lt;!-- Contenido principal --&gt;
+    &lt;main&gt;
+        &lt;!-- Artículo independiente --&gt;
+        &lt;article&gt;
+            &lt;h2&gt;Título del Artículo&lt;/h2&gt;
+            &lt;p&gt;Contenido del artículo...&lt;/p&gt;
+        &lt;/article&gt;
+        
+        &lt;!-- Contenido relacionado --&gt;
+        &lt;aside&gt;
+            &lt;h3&gt;Artículos Relacionados&lt;/h3&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Artículo 1&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Artículo 2&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/aside&gt;
+    &lt;/main&gt;
+    
+    &lt;!-- Pie de página --&gt;
+    &lt;footer&gt;
+        &lt;p&gt;&amp;copy; 2025 Mi Sitio Web&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de Navegación -->
+        <section id="navbar-section" class="content-section">
+            <h2>🧭 Barras de Navegación (NavBar)</h2>
+            <div class="explanation">
+                <h3>¿Qué es una NavBar?</h3>
+                <p>Una barra de navegación (NavBar) es un elemento fundamental en el diseño web que permite a los usuarios navegar entre diferentes secciones o páginas de un sitio web. Es como el mapa de un sitio web.</p>
+                
+                <h4>Tipos de NavBar:</h4>
+                <ul>
+                    <li><strong>Horizontal:</strong> Se extiende de izquierda a derecha</li>
+                    <li><strong>Vertical:</strong> Se extiende de arriba hacia abajo</li>
+                    <li><strong>Fija:</strong> Permanece visible al hacer scroll</li>
+                    <li><strong>Responsive:</strong> Se adapta a diferentes tamaños de pantalla</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplo Funcional:</h3>
+                <div class="demo-box">
+                    <nav class="demo-navbar">
+                        <div class="nav-brand">Mi Sitio</div>
+                        <ul class="nav-links">
+                            <li><a href="#">Inicio</a></li>
+                            <li><a href="#">Servicios</a></li>
+                            <li><a href="#">Acerca de</a></li>
+                            <li><a href="#">Contacto</a></li>
+                        </ul>
+                        <div class="hamburger">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código HTML:</h3>
+                <pre><code class="language-html">&lt;nav class="demo-navbar"&gt;
+    &lt;!-- Logo o nombre del sitio --&gt;
+    &lt;div class="nav-brand"&gt;Mi Sitio&lt;/div&gt;
+    
+    &lt;!-- Lista de enlaces de navegación --&gt;
+    &lt;ul class="nav-links"&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Servicios&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Acerca de&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;Contacto&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    
+    &lt;!-- Menú hamburguesa para móviles --&gt;
+    &lt;div class="hamburger"&gt;
+        &lt;span&gt;&lt;/span&gt;
+        &lt;span&gt;&lt;/span&gt;
+        &lt;span&gt;&lt;/span&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de Formularios -->
+        <section id="forms-section" class="content-section">
+            <h2>📝 Formularios HTML</h2>
+            <div class="explanation">
+                <h3>¿Qué son los Formularios?</h3>
+                <p>Los formularios son elementos que permiten a los usuarios enviar datos al servidor. Son esenciales para la interacción usuario-sitio web.</p>
+                
+                <h4>Elementos principales:</h4>
+                <ul>
+                    <li><strong>input:</strong> Campos de entrada de datos</li>
+                    <li><strong>textarea:</strong> Áreas de texto multilínea</li>
+                    <li><strong>select:</strong> Listas desplegables</li>
+                    <li><strong>button:</strong> Botones de acción</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplo Funcional:</h3>
+                <div class="demo-box">
+                    <form class="demo-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje:</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit">Enviar</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código HTML:</h3>
+                <pre><code class="language-html">&lt;form class="demo-form" id="contactForm"&gt;
+    &lt;!-- Campo de texto para el nombre --&gt;
+    &lt;div class="form-group"&gt;
+        &lt;label for="name"&gt;Nombre:&lt;/label&gt;
+        &lt;input type="text" id="name" name="name" required&gt;
+    &lt;/div&gt;
+    
+    &lt;!-- Campo de email con validación --&gt;
+    &lt;div class="form-group"&gt;
+        &lt;label for="email"&gt;Email:&lt;/label&gt;
+        &lt;input type="email" id="email" name="email" required&gt;
+    &lt;/div&gt;
+    
+    &lt;!-- Área de texto para mensajes largos --&gt;
+    &lt;div class="form-group"&gt;
+        &lt;label for="message"&gt;Mensaje:&lt;/label&gt;
+        &lt;textarea id="message" name="message" rows="4" required&gt;&lt;/textarea&gt;
+    &lt;/div&gt;
+    
+    &lt;!-- Botón de envío --&gt;
+    &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de Layouts -->
+        <section id="layouts-section" class="content-section">
+            <h2>📐 Layouts con CSS</h2>
+            <div class="explanation">
+                <h3>¿Qué son los Layouts?</h3>
+                <p>Los layouts definen cómo se organizan y distribuyen los elementos en una página web. CSS ofrece varias técnicas modernas para crear layouts flexibles y responsivos.</p>
+                
+                <h4>Técnicas principales:</h4>
+                <ul>
+                    <li><strong>Flexbox:</strong> Para layouts unidimensionales</li>
+                    <li><strong>CSS Grid:</strong> Para layouts bidimensionales</li>
+                    <li><strong>Float:</strong> Técnica tradicional (menos usada)</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplo con Flexbox:</h3>
+                <div class="demo-box">
+                    <div class="flex-container">
+                        <div class="flex-item">Item 1</div>
+                        <div class="flex-item">Item 2</div>
+                        <div class="flex-item">Item 3</div>
+                    </div>
+                </div>
+                
+                <h3>Ejemplo con CSS Grid:</h3>
+                <div class="demo-box">
+                    <div class="grid-container">
+                        <div class="grid-item header">Header</div>
+                        <div class="grid-item sidebar">Sidebar</div>
+                        <div class="grid-item main">Main Content</div>
+                        <div class="grid-item footer">Footer</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código CSS - Flexbox:</h3>
+                <pre><code class="language-css">/* Contenedor flex */
+.flex-container {
+    display: flex;
+    justify-content: space-around; /* Distribución horizontal */
+    align-items: center; /* Alineación vertical */
+    gap: 20px; /* Espacio entre elementos */
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+/* Elementos flex */
+.flex-item {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1; /* Crecen igualmente */
+}</code></pre>
+                
+                <h3>Código CSS - Grid:</h3>
+                <pre><code class="language-css">/* Contenedor grid */
+.grid-container {
+    display: grid;
+    grid-template-areas: 
+        "header header"
+        "sidebar main"
+        "footer footer";
+    grid-template-columns: 200px 1fr; /* Sidebar fijo, main flexible */
+    grid-template-rows: auto 1fr auto;
+    gap: 10px;
+    height: 300px;
+}
+
+/* Elementos grid */
+.header { grid-area: header; background-color: #007bff; }
+.sidebar { grid-area: sidebar; background-color: #28a745; }
+.main { grid-area: main; background-color: #ffc107; }
+.footer { grid-area: footer; background-color: #dc3545; }</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de CSS Avanzado -->
+        <section id="css-advanced-section" class="content-section">
+            <h2>🎨 CSS Avanzado: Animaciones y Transformaciones</h2>
+            <div class="explanation">
+                <h3>¿Qué es CSS Avanzado?</h3>
+                <p>CSS avanzado incluye técnicas modernas como animaciones, transformaciones, variables CSS y efectos visuales complejos que dan vida a las interfaces.</p>
+                
+                <h4>Conceptos principales:</h4>
+                <ul>
+                    <li><strong>Animations:</strong> Secuencias de cambios de estilo</li>
+                    <li><strong>Transforms:</strong> Rotaciones, escalas y traslaciones</li>
+                    <li><strong>Transitions:</strong> Cambios suaves entre estados</li>
+                    <li><strong>CSS Variables:</strong> Propiedades personalizadas reutilizables</li>
+                    <li><strong>Pseudo-elementos:</strong> ::before, ::after</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplos Interactivos:</h3>
+                <div class="demo-box">
+                    <div class="css-advanced-demo">
+                        <div class="animation-card bounce">Bounce Animation</div>
+                        <div class="animation-card rotate">Rotate Transform</div>
+                        <div class="animation-card scale">Scale Effect</div>
+                        <div class="animation-card gradient">Gradient Animation</div>
+                    </div>
+                </div>
+                
+                <h3>Variables CSS en Acción:</h3>
+                <div class="demo-box">
+                    <div class="css-variables-demo">
+                        <button class="theme-btn" data-theme="blue">Tema Azul</button>
+                        <button class="theme-btn" data-theme="green">Tema Verde</button>
+                        <button class="theme-btn" data-theme="purple">Tema Morado</button>
+                        <div class="variable-card" id="variableCard">
+                            <h4>Tarjeta con Variables CSS</h4>
+                            <p>Los colores cambian dinámicamente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código CSS - Animaciones:</h3>
+                <pre><code class="language-css">/* Definir animación con keyframes */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-20px);
+    }
+    60% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Aplicar animación */
+.bounce {
+    animation: bounce 2s infinite;
+}
+
+/* Transformaciones */
+.rotate:hover {
+    transform: rotate(360deg);
+    transition: transform 0.5s ease;
+}
+
+.scale:hover {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}</code></pre>
+                
+                <h3>Código CSS - Variables:</h3>
+                <pre><code class="language-css">/* Definir variables CSS */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --border-radius: 8px;
+    --spacing: 1rem;
+}
+
+/* Usar variables */
+.variable-card {
+    background: var(--primary-color);
+    color: white;
+    border-radius: var(--border-radius);
+    padding: var(--spacing);
+    transition: all 0.3s ease;
+}
+
+/* Cambiar variables dinámicamente */
+[data-theme="blue"] {
+    --primary-color: #007bff;
+}
+
+[data-theme="green"] {
+    --primary-color: #28a745;
+}
+
+[data-theme="purple"] {
+    --primary-color: #6f42c1;
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de JavaScript -->
+        <section id="js-section" class="content-section">
+            <h2>⚡ JavaScript y DOM</h2>
+            <div class="explanation">
+                <h3>¿Qué es JavaScript?</h3>
+                <p>JavaScript es el lenguaje de programación que da vida a las páginas web, permitiendo interactividad, manipulación del DOM y respuesta a eventos del usuario.</p>
+                
+                <h4>Conceptos clave:</h4>
+                <ul>
+                    <li><strong>DOM:</strong> Document Object Model - representación de la página</li>
+                    <li><strong>Eventos:</strong> Acciones del usuario (click, hover, etc.)</li>
+                    <li><strong>Funciones:</strong> Bloques de código reutilizable</li>
+                    <li><strong>Variables:</strong> Contenedores de datos</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplo Interactivo:</h3>
+                <div class="demo-box">
+                    <div class="js-demo">
+                        <button id="colorBtn">Cambiar Color</button>
+                        <button id="textBtn">Cambiar Texto</button>
+                        <div id="demoBox" class="interactive-box">¡Haz click en los botones!</div>
+                        <p>Contador de clicks: <span id="counter">0</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código JavaScript:</h3>
+                <pre><code class="language-javascript">// Variables para almacenar referencias a elementos
+const colorBtn = document.getElementById('colorBtn');
+const textBtn = document.getElementById('textBtn');
+const demoBox = document.getElementById('demoBox');
+const counter = document.getElementById('counter');
+
+// Variable para contar clicks
+let clickCount = 0;
+
+// Array de colores para alternar
+const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4', '#feca57'];
+let currentColorIndex = 0;
+
+// Función para cambiar color
+function changeColor() {
+    demoBox.style.backgroundColor = colors[currentColorIndex];
+    currentColorIndex = (currentColorIndex + 1) % colors.length;
+    updateCounter();
+}
+
+// Función para cambiar texto
+function changeText() {
+    const texts = ['¡Excelente!', '¡Genial!', '¡Fantástico!', '¡Increíble!'];
+    const randomText = texts[Math.floor(Math.random() * texts.length)];
+    demoBox.textContent = randomText;
+    updateCounter();
+}
+
+// Función para actualizar contador
+function updateCounter() {
+    clickCount++;
+    counter.textContent = clickCount;
+}
+
+// Event listeners - escuchan eventos del usuario
+colorBtn.addEventListener('click', changeColor);
+textBtn.addEventListener('click', changeText);</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de JavaScript Moderno -->
+        <section id="js-modern-section" class="content-section">
+            <h2>🚀 JavaScript Moderno (ES6+)</h2>
+            <div class="explanation">
+                <h3>¿Qué es JavaScript Moderno?</h3>
+                <p>JavaScript moderno incluye características introducidas desde ES6 (2015) que hacen el código más limpio, eficiente y fácil de mantener.</p>
+                
+                <h4>Características principales:</h4>
+                <ul>
+                    <li><strong>Arrow Functions:</strong> Sintaxis más concisa para funciones</li>
+                    <li><strong>Destructuring:</strong> Extraer valores de arrays y objetos</li>
+                    <li><strong>Template Literals:</strong> Strings con interpolación</li>
+                    <li><strong>Async/Await:</strong> Manejo moderno de asincronía</li>
+                    <li><strong>Modules:</strong> Import/Export de código</li>
+                    <li><strong>Spread Operator:</strong> Expandir arrays y objetos</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplos Interactivos:</h3>
+                <div class="demo-box">
+                    <div class="js-modern-demo">
+                        <button id="fetchBtn">Fetch API Demo</button>
+                        <button id="asyncBtn">Async/Await Demo</button>
+                        <button id="destructureBtn">Destructuring Demo</button>
+                        <div id="modernOutput" class="modern-output">
+                            <p>Haz click en los botones para ver JavaScript moderno en acción</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3>Array Methods Modernos:</h3>
+                <div class="demo-box">
+                    <div class="array-methods-demo">
+                        <button id="mapBtn">Map</button>
+                        <button id="filterBtn">Filter</button>
+                        <button id="reduceBtn">Reduce</button>
+                        <div id="arrayOutput" class="array-output">
+                            <p>Datos originales: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código JavaScript - Arrow Functions:</h3>
+                <pre><code class="language-javascript">// Función tradicional
+function suma(a, b) {
+    return a + b;
+}
+
+// Arrow function
+const suma = (a, b) => a + b;
+
+// Arrow function con múltiples líneas
+const procesarDatos = (datos) => {
+    const procesados = datos.map(item => item * 2);
+    return procesados.filter(item => item > 10);
+};</code></pre>
+                
+                <h3>Código JavaScript - Destructuring:</h3>
+                <pre><code class="language-javascript">// Destructuring de objetos
+const usuario = {
+    nombre: 'Juan',
+    edad: 30,
+    email: 'juan@email.com'
+};
+
+const { nombre, edad } = usuario;
+console.log(nombre, edad); // Juan 30
+
+// Destructuring de arrays
+const numeros = [1, 2, 3, 4, 5];
+const [primero, segundo, ...resto] = numeros;
+console.log(primero, segundo, resto); // 1 2 [3, 4, 5]</code></pre>
+                
+                <h3>Código JavaScript - Async/Await:</h3>
+                <pre><code class="language-javascript">// Función asíncrona moderna
+async function obtenerDatos() {
+    try {
+        const respuesta = await fetch('https://api.ejemplo.com/datos');
+        const datos = await respuesta.json();
+        return datos;
+    } catch (error) {
+        console.error('Error:', error);
+        throw error;
+    }
+}
+
+// Uso de la función
+obtenerDatos()
+    .then(datos => console.log(datos))
+    .catch(error => console.error(error));</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de APIs del Navegador -->
+        <section id="browser-apis-section" class="content-section">
+            <h2>🌐 APIs del Navegador</h2>
+            <div class="explanation">
+                <h3>¿Qué son las APIs del Navegador?</h3>
+                <p>Las APIs del navegador son interfaces que permiten a JavaScript interactuar con funcionalidades del navegador y del sistema operativo.</p>
+                
+                <h4>APIs principales:</h4>
+                <ul>
+                    <li><strong>Geolocation API:</strong> Obtener ubicación del usuario</li>
+                    <li><strong>Local Storage:</strong> Almacenamiento local persistente</li>
+                    <li><strong>Fetch API:</strong> Realizar peticiones HTTP</li>
+                    <li><strong>Notification API:</strong> Mostrar notificaciones</li>
+                    <li><strong>Web Workers:</strong> Procesamiento en segundo plano</li>
+                    <li><strong>Canvas API:</strong> Dibujo y gráficos</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplos de APIs:</h3>
+                <div class="demo-box">
+                    <div class="browser-apis-demo">
+                        <button id="locationBtn">Obtener Ubicación</button>
+                        <button id="storageBtn">Local Storage</button>
+                        <button id="notificationBtn">Notificación</button>
+                        <div id="apiOutput" class="api-output">
+                            <p>Haz click en los botones para probar las APIs</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3>Canvas Demo:</h3>
+                <div class="demo-box">
+                    <canvas id="demoCanvas" width="400" height="200" style="border: 1px solid #ccc;"></canvas>
+                    <br>
+                    <button id="drawBtn">Dibujar</button>
+                    <button id="clearBtn">Limpiar</button>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código JavaScript - Geolocation API:</h3>
+                <pre><code class="language-javascript">// Obtener ubicación del usuario
+function obtenerUbicacion() {
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(
+            function(position) {
+                const lat = position.coords.latitude;
+                const lon = position.coords.longitude;
+                console.log(`Latitud: ${lat}, Longitud: ${lon}`);
+            },
+            function(error) {
+                console.error('Error obteniendo ubicación:', error);
+            }
+        );
+    } else {
+        console.log('Geolocation no soportada');
+    }
+}</code></pre>
+                
+                <h3>Código JavaScript - Local Storage:</h3>
+                <pre><code class="language-javascript">// Guardar datos en Local Storage
+function guardarDatos(clave, valor) {
+    localStorage.setItem(clave, JSON.stringify(valor));
+}
+
+// Obtener datos de Local Storage
+function obtenerDatos(clave) {
+    const datos = localStorage.getItem(clave);
+    return datos ? JSON.parse(datos) : null;
+}
+
+// Ejemplo de uso
+const usuario = { nombre: 'Ana', edad: 25 };
+guardarDatos('usuario', usuario);
+const usuarioGuardado = obtenerDatos('usuario');</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de Metodologías CSS -->
+        <section id="css-methodologies-section" class="content-section">
+            <h2>🎨 Metodologías CSS</h2>
+            <div class="explanation">
+                <h3>¿Qué son las Metodologías CSS?</h3>
+                <p>Las metodologías CSS son enfoques sistemáticos para escribir y organizar código CSS de manera escalable, mantenible y reutilizable.</p>
+            </div>
+
+            <div class="methodology-container">
+                <div class="methodology-category">
+                    <h4>BEM (Block Element Modifier)</h4>
+                    <p>Una metodología que ayuda a crear componentes reutilizables y código compartible en CSS.</p>
+                    <div class="code-container">
+                        <pre><code class="language-css">/* Block */
+.card { }
+
+/* Element */
+.card__title { }
+.card__content { }
+
+/* Modifier */
+.card--featured { }
+.card__title--large { }</code></pre>
+                    </div>
+                    <div class="demo-box">
+                        <div class="card card--featured">
+                            <h3 class="card__title card__title--large">Tarjeta Destacada</h3>
+                            <p class="card__content">Este es el contenido de la tarjeta usando metodología BEM.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="methodology-category">
+                    <h4>SASS/SCSS</h4>
+                    <p>Un preprocesador CSS que añade características como variables, anidamiento y mixins.</p>
+                    <div class="code-container">
+                        <pre><code class="language-scss">// Variables
+$primary-color: #3498db;
+$border-radius: 8px;
+
+// Mixins
+@mixin button-style($bg-color) {
+  background-color: $bg-color;
+  border: none;
+  border-radius: $border-radius;
+  padding: 10px 20px;
+  cursor: pointer;
+  
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+// Uso
+.btn-primary {
+  @include button-style($primary-color);
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="methodology-category">
+                    <h4>CSS Modules</h4>
+                    <p>Un sistema que permite escribir CSS con alcance local automáticamente.</p>
+                    <div class="code-container">
+                        <pre><code class="language-css">/* styles.module.css */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 2rem;
+  color: #333;
+}
+
+.button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="methodology-category">
+                    <h4>Atomic CSS</h4>
+                    <p>Una metodología que favorece clases pequeñas y de propósito único.</p>
+                    <div class="code-container">
+                        <pre><code class="language-css">/* Clases utilitarias */
+.m-1 { margin: 0.25rem; }
+.m-2 { margin: 0.5rem; }
+.p-1 { padding: 0.25rem; }
+.p-2 { padding: 0.5rem; }
+.text-center { text-align: center; }
+.text-bold { font-weight: bold; }
+.bg-blue { background-color: #3498db; }
+.text-white { color: white; }</code></pre>
+                    </div>
+                    <div class="demo-box">
+                        <div class="p-2 bg-blue text-white text-center">
+                            <h4 class="m-1 text-bold">Ejemplo Atomic CSS</h4>
+                            <p class="m-1">Usando clases utilitarias para el estilo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="methodology-category">
+                    <h4>OOCSS (Object-Oriented CSS)</h4>
+                    <p>Separa la estructura del diseño y el contenedor del contenido.</p>
+                    <div class="code-container">
+                        <pre><code class="language-css">/* Estructura */
+.media {
+  display: flex;
+  align-items: flex-start;
+}
+
+.media__object {
+  flex-shrink: 0;
+  margin-right: 1rem;
+}
+
+.media__body {
+  flex: 1;
+}
+
+/* Diseño */
+.media--reverse .media__object {
+  margin-right: 0;
+  margin-left: 1rem;
+  order: 1;
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="methodology-category">
+                    <h4>SMACSS (Scalable and Modular Architecture)</h4>
+                    <p>Categoriza las reglas CSS en: Base, Layout, Module, State y Theme.</p>
+                    <div class="code-container">
+                        <pre><code class="language-css">/* Base */
+body { margin: 0; font-family: Arial, sans-serif; }
+
+/* Layout */
+.l-header { }
+.l-sidebar { }
+.l-main { }
+
+/* Module */
+.module { }
+.module-title { }
+
+/* State */
+.is-hidden { display: none; }
+.is-active { }
+
+/* Theme */
+.theme-dark { background: #333; color: white; }</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Accesibilidad -->
+        <section id="accessibility-section" class="content-section">
+            <h2>♿ Accesibilidad Web (a11y)</h2>
+            <div class="explanation">
+                <h3>¿Qué es la Accesibilidad Web?</h3>
+                <p>La accesibilidad web asegura que las páginas web sean utilizables por personas con discapacidades, mejorando la experiencia para todos los usuarios.</p>
+                
+                <h4>Principios WCAG:</h4>
+                <ul>
+                    <li><strong>Perceptible:</strong> La información debe ser presentada de forma que los usuarios puedan percibirla</li>
+                    <li><strong>Operable:</strong> Los componentes de la interfaz deben ser operables</li>
+                    <li><strong>Comprensible:</strong> La información y el funcionamiento de la interfaz deben ser comprensibles</li>
+                    <li><strong>Robusto:</strong> El contenido debe ser robusto para diferentes tecnologías de asistencia</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplos de Accesibilidad:</h3>
+                <div class="demo-box">
+                    <div class="accessibility-demo">
+                        <h4>Formulario Accesible:</h4>
+                        <form class="accessible-form">
+                            <label for="accName">Nombre (requerido):</label>
+                            <input type="text" id="accName" required aria-describedby="nameHelp">
+                            <div id="nameHelp" class="help-text">Ingresa tu nombre completo</div>
+                            
+                            <fieldset>
+                                <legend>Selecciona tu preferencia:</legend>
+                                <input type="radio" id="option1" name="preference" value="opcion1">
+                                <label for="option1">Opción 1</label>
+                                
+                                <input type="radio" id="option2" name="preference" value="opcion2">
+                                <label for="option2">Opción 2</label>
+                            </fieldset>
+                            
+                            <button type="submit" aria-describedby="submitHelp">Enviar</button>
+                            <div id="submitHelp" class="help-text">Presiona Enter o haz click para enviar</div>
+                        </form>
+                    </div>
+                </div>
+                
+                <h3>Navegación con Teclado:</h3>
+                <div class="demo-box">
+                    <div class="keyboard-nav-demo">
+                        <p>Usa Tab para navegar y Enter/Espacio para activar:</p>
+                        <button class="accessible-btn" tabindex="0">Botón 1</button>
+                        <button class="accessible-btn" tabindex="0">Botón 2</button>
+                        <button class="accessible-btn" tabindex="0">Botón 3</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código HTML - Accesibilidad:</h3>
+                <pre><code class="language-html">&lt;!-- Etiquetas semánticas y ARIA --&gt;
+&lt;form role="form" aria-labelledby="form-title"&gt;
+    &lt;h2 id="form-title"&gt;Formulario de Contacto&lt;/h2&gt;
+    
+    &lt;!-- Label asociado correctamente --&gt;
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" 
+           aria-describedby="email-help" 
+           aria-required="true"&gt;
+    &lt;div id="email-help"&gt;Ingresa un email válido&lt;/div&gt;
+    
+    &lt;!-- Botón con descripción --&gt;
+    &lt;button type="submit" 
+            aria-describedby="submit-help"&gt;
+        Enviar Formulario
+    &lt;/button&gt;
+    &lt;div id="submit-help"&gt;Se enviará por email&lt;/div&gt;
+&lt;/form&gt;</code></pre>
+                
+                <h3>Código CSS - Accesibilidad:</h3>
+                <pre><code class="language-css">/* Foco visible para navegación por teclado */
+:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+/* Texto alternativo para lectores de pantalla */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Contraste adecuado */
+.high-contrast {
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+/* Respeta las preferencias del usuario */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de Performance -->
+        <section id="performance-section" class="content-section">
+            <h2>⚡ Performance y Optimización</h2>
+            <div class="explanation">
+                <h3>¿Qué es la Performance Web?</h3>
+                <p>La performance web se refiere a la velocidad y eficiencia con la que se cargan y ejecutan las páginas web, afectando directamente la experiencia del usuario.</p>
+                
+                <h4>Métricas importantes:</h4>
+                <ul>
+                    <li><strong>FCP (First Contentful Paint):</strong> Tiempo hasta el primer contenido</li>
+                    <li><strong>LCP (Largest Contentful Paint):</strong> Tiempo hasta el contenido principal</li>
+                    <li><strong>CLS (Cumulative Layout Shift):</strong> Estabilidad visual</li>
+                    <li><strong>FID (First Input Delay):</strong> Tiempo de respuesta a interacciones</li>
+                    <li><strong>TTI (Time to Interactive):</strong> Tiempo hasta interactividad completa</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Herramientas de Performance:</h3>
+                <div class="demo-box">
+                    <div class="performance-demo">
+                        <button id="measureBtn">Medir Performance</button>
+                        <button id="optimizeBtn">Simular Optimización</button>
+                        <div id="performanceOutput" class="performance-output">
+                            <p>Haz click para medir la performance de la página</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3>Lazy Loading Demo:</h3>
+                <div class="demo-box">
+                    <div class="lazy-loading-demo">
+                        <p>Imágenes con lazy loading:</p>
+                        <img class="lazy-image" data-src="https://picsum.photos/300/200?random=1" alt="Imagen 1">
+                        <img class="lazy-image" data-src="https://picsum.photos/300/200?random=2" alt="Imagen 2">
+                        <img class="lazy-image" data-src="https://picsum.photos/300/200?random=3" alt="Imagen 3">
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código JavaScript - Performance API:</h3>
+                <pre><code class="language-javascript">// Medir performance de la página
+function medirPerformance() {
+    const navigation = performance.getEntriesByType('navigation')[0];
+    const paint = performance.getEntriesByType('paint');
+    
+    console.log('Tiempo de carga DOM:', navigation.domContentLoadedEventEnd);
+    console.log('Tiempo de carga completa:', navigation.loadEventEnd);
+    
+    paint.forEach(entry => {
+        console.log(`${entry.name}: ${entry.startTime}ms`);
+    });
+}
+
+// Lazy loading de imágenes
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '50px'
+};
+
+const imageObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            const img = entry.target;
+            img.src = img.dataset.src;
+            img.classList.remove('lazy');
+            imageObserver.unobserve(img);
+        }
+    });
+}, observerOptions);</code></pre>
+                
+                <h3>Código CSS - Optimización:</h3>
+                <pre><code class="language-css">/* Optimización de renderizado */
+.optimized {
+    will-change: transform; /* Indica al navegador qué propiedades cambiarán */
+    transform: translateZ(0); /* Fuerza aceleración por hardware */
+}
+
+/* Lazy loading de imágenes */
+.lazy-image {
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.lazy-image.loaded {
+    opacity: 1;
+}
+
+/* Optimización de fuentes */
+@font-face {
+    font-family: 'MiFuente';
+    src: url('fuente.woff2') format('woff2');
+    font-display: swap; /* Mejora la carga de fuentes */
+}
+
+/* Critical CSS - estilos críticos inline */
+.above-fold {
+    /* Estilos para contenido visible inicialmente */
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de Herramientas de Desarrollo -->
+        <section id="dev-tools-section" class="content-section">
+            <h2>🛠️ Herramientas de Desarrollo</h2>
+            <div class="explanation">
+                <h3>¿Qué son las Herramientas de Desarrollo?</h3>
+                <p>Las herramientas de desarrollo son aplicaciones y utilidades que facilitan la creación, depuración y optimización de sitios web.</p>
+                
+                <h4>Categorías principales:</h4>
+                
+                <div class="tool-category">
+                    <h5>📝 Editores de Código</h5>
+                    <ul>
+                        <li><strong>VS Code:</strong> Editor gratuito de Microsoft con extensiones, depuración integrada, terminal y Git. Ideal para desarrollo web moderno.</li>
+                        <li><strong>Sublime Text:</strong> Editor ligero y rápido con múltiples cursores, búsqueda potente y personalización avanzada.</li>
+                        <li><strong>Atom:</strong> Editor open-source (descontinuado) que fue popular por su hackabilidad y paquetes de la comunidad.</li>
+                    </ul>
+                </div>
+                
+                <div class="tool-category">
+                    <h5>🔄 Control de Versiones</h5>
+                    <ul>
+                        <li><strong>Git:</strong> Sistema de control de versiones distribuido que rastrea cambios en el código, permite colaboración y manejo de ramas.</li>
+                        <li><strong>GitHub:</strong> Plataforma web para alojar repositorios Git con funciones sociales, issues, pull requests y CI/CD.</li>
+                        <li><strong>GitLab:</strong> Alternativa a GitHub con DevOps integrado, pipelines CI/CD y herramientas de gestión de proyectos.</li>
+                    </ul>
+                </div>
+                
+                <div class="tool-category">
+                    <h5>📦 Bundlers (Empaquetadores)</h5>
+                    <ul>
+                        <li><strong>Webpack:</strong> Empaquetador de módulos que procesa y optimiza archivos JavaScript, CSS, imágenes para producción.</li>
+                        <li><strong>Vite:</strong> Herramienta de build moderna y rápida con hot reload instantáneo, ideal para frameworks como Vue y React.</li>
+                        <li><strong>Parcel:</strong> Bundler "zero-config" que funciona sin configuración, detecta automáticamente dependencias y optimiza.</li>
+                    </ul>
+                </div>
+                
+                <div class="tool-category">
+                    <h5>🎨 Preprocesadores CSS</h5>
+                    <ul>
+                        <li><strong>Sass:</strong> Extiende CSS con variables, anidamiento, mixins y funciones para escribir estilos más mantenibles.</li>
+                        <li><strong>Less:</strong> Preprocesador CSS similar a Sass con sintaxis más cercana a CSS vanilla.</li>
+                        <li><strong>PostCSS:</strong> Herramienta que transforma CSS con plugins, incluyendo autoprefixer y optimizaciones.</li>
+                    </ul>
+                </div>
+                
+                <div class="tool-category">
+                    <h5>⚛️ Frameworks JavaScript</h5>
+                    <ul>
+                        <li><strong>React:</strong> Biblioteca de Facebook para crear interfaces de usuario con componentes reutilizables y estado reactivo.</li>
+                        <li><strong>Vue:</strong> Framework progresivo fácil de aprender, con sintaxis declarativa y ecosistema completo.</li>
+                        <li><strong>Angular:</strong> Framework completo de Google con TypeScript, inyección de dependencias y arquitectura robusta.</li>
+                    </ul>
+                </div>
+                
+                <div class="tool-category">
+                    <h5>🧪 Testing (Pruebas)</h5>
+                    <ul>
+                        <li><strong>Jest:</strong> Framework de testing de JavaScript con mocking, snapshots y cobertura de código integrada.</li>
+                        <li><strong>Cypress:</strong> Herramienta de testing end-to-end que simula interacciones reales del usuario en el navegador.</li>
+                        <li><strong>Playwright:</strong> Framework moderno para testing automatizado cross-browser con APIs potentes para web apps.</li>
+                    </ul>
+                </div>
+                
+                <p><em>Cada herramienta resuelve problemas específicos en el flujo de desarrollo web moderno, desde escribir código hasta desplegarlo en producción.</em></p>
+            </div>
+
+            <div class="demo-container">
+                <h3>DevTools del Navegador:</h3>
+                <div class="demo-box">
+                    <div class="devtools-demo">
+                        <button id="consoleBtn">Console.log Demo</button>
+                        <button id="debugBtn">Debugger Demo</button>
+                        <button id="profileBtn">Performance Profile</button>
+                        <div id="devtoolsOutput" class="devtools-output">
+                            <p>Abre las DevTools (F12) y haz click en los botones</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3>Git Commands Simulator:</h3>
+                <div class="demo-box">
+                    <div class="git-demo">
+                        <div class="git-commands">
+                            <button class="git-btn" data-command="init">git init</button>
+                            <button class="git-btn" data-command="add">git add .</button>
+                            <button class="git-btn" data-command="commit">git commit</button>
+                            <button class="git-btn" data-command="push">git push</button>
+                        </div>
+                        <div id="gitOutput" class="git-output">
+                            <p>Simula comandos de Git:</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Comandos Git Esenciales:</h3>
+                <pre><code class="language-bash"># Inicializar repositorio
+git init
+
+# Agregar archivos al staging
+git add .
+git add archivo.js
+
+# Hacer commit
+git commit -m "Mensaje descriptivo"
+
+# Ver estado
+git status
+
+# Ver historial
+git log --oneline
+
+# Crear y cambiar a nueva rama
+git checkout -b nueva-rama
+
+# Fusionar ramas
+git merge rama-a-fusionar
+
+# Subir cambios
+git push origin main</code></pre>
+                
+                <h3>Package.json Ejemplo:</h3>
+                <pre><code class="language-json">{
+  "name": "mi-proyecto-web",
+  "version": "1.0.0",
+  "description": "Proyecto de desarrollo web",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "jest",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "eslint": "^8.45.0",
+    "jest": "^29.6.0",
+    "vite": "^4.4.0"
+  }
+}</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de Testing y Debugging -->
+        <section id="testing-debugging-section" class="content-section">
+            <h2>🧪 Testing y Debugging</h2>
+            <div class="explanation">
+                <h3>¿Qué es Testing y Debugging?</h3>
+                <p>Testing y debugging son procesos fundamentales para asegurar la calidad y funcionamiento correcto del código web.</p>
+                
+                <h4>Tipos de testing:</h4>
+                <ul>
+                    <li><strong>Unit Testing:</strong> Pruebas de funciones individuales</li>
+                    <li><strong>Integration Testing:</strong> Pruebas de interacción entre componentes</li>
+                    <li><strong>E2E Testing:</strong> Pruebas de flujo completo de usuario</li>
+                    <li><strong>Visual Testing:</strong> Pruebas de apariencia visual</li>
+                    <li><strong>Performance Testing:</strong> Pruebas de rendimiento</li>
+                    <li><strong>Accessibility Testing:</strong> Pruebas de accesibilidad</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Debugging Tools Demo:</h3>
+                <div class="demo-box">
+                    <div class="debugging-demo">
+                        <button id="errorBtn">Generar Error</button>
+                        <button id="warningBtn">Generar Warning</button>
+                        <button id="networkBtn">Test Network</button>
+                        <button id="memoryBtn">Test Memory</button>
+                        <div id="debugOutput" class="debug-output">
+                            <p>Abre DevTools (F12) y haz click en los botones para ver debugging en acción</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3>Unit Testing Simulator:</h3>
+                <div class="demo-box">
+                    <div class="testing-demo">
+                        <button id="runTestsBtn">Ejecutar Tests</button>
+                        <button id="testCoverageBtn">Ver Coverage</button>
+                        <div id="testResults" class="test-results">
+                            <p>Haz click para ejecutar tests simulados</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3>Code Quality Checker:</h3>
+                <div class="demo-box">
+                    <div class="quality-demo">
+                        <textarea id="codeInput" placeholder="Escribe código JavaScript aquí..." rows="4">function suma(a, b) {
+    return a + b;
+}</textarea>
+                        <button id="lintBtn">Analizar Código</button>
+                        <div id="lintResults" class="lint-results">
+                            <p>Escribe código y haz click en "Analizar Código"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código JavaScript - Unit Testing (Jest):</h3>
+                <pre><code class="language-javascript">// Función a testear
+function suma(a, b) {
+    return a + b;
+}
+
+function dividir(a, b) {
+    if (b === 0) {
+        throw new Error('División por cero no permitida');
+    }
+    return a / b;
+}
+
+// Tests con Jest
+describe('Funciones matemáticas', () => {
+    test('suma dos números correctamente', () => {
+        expect(suma(2, 3)).toBe(5);
+        expect(suma(-1, 1)).toBe(0);
+        expect(suma(0, 0)).toBe(0);
+    });
+    
+    test('división funciona correctamente', () => {
+        expect(dividir(10, 2)).toBe(5);
+        expect(dividir(9, 3)).toBe(3);
+    });
+    
+    test('división por cero lanza error', () => {
+        expect(() => {
+            dividir(10, 0);
+        }).toThrow('División por cero no permitida');
+    });
+});
+
+// Test asíncrono
+test('fetch de datos', async () => {
+    const data = await fetchUserData(1);
+    expect(data).toHaveProperty('name');
+    expect(data).toHaveProperty('email');
+});</code></pre>
+                
+                <h3>Código JavaScript - Debugging Techniques:</h3>
+                <pre><code class="language-javascript">// Console debugging
+function debugExample(data) {
+    console.log('Entrada:', data);
+    console.time('Procesamiento');
+    
+    // Punto de interrupción condicional
+    if (data.length > 100) {
+        debugger;
+    }
+    
+    const result = data.map(item => {
+        console.log('Procesando:', item);
+        return item * 2;
+    });
+    
+    console.timeEnd('Procesamiento');
+    console.log('Resultado:', result);
+    return result;
+}
+
+// Error handling
+function safeFunction(callback) {
+    try {
+        return callback();
+    } catch (error) {
+        console.error('Error capturado:', error.message);
+        console.trace(); // Stack trace
+        
+        // Reportar error a servicio de monitoreo
+        reportError(error);
+        
+        return null;
+    }
+}
+
+// Performance monitoring
+function monitorPerformance(fn) {
+    return function(...args) {
+        const start = performance.now();
+        const result = fn.apply(this, args);
+        const end = performance.now();
+        
+        console.log(`${fn.name} ejecutado en ${end - start}ms`);
+        return result;
+    };
+}</code></pre>
+                
+                <h3>Código JavaScript - E2E Testing (Cypress):</h3>
+                <pre><code class="language-javascript">// cypress/integration/user-flow.spec.js
+describe('Flujo de usuario', () => {
+    beforeEach(() => {
+        cy.visit('/');
+    });
+    
+    it('debería navegar por todas las secciones', () => {
+        // Test de navegación
+        cy.get('nav a').should('have.length.greaterThan', 5);
+        
+        // Click en sección de formularios
+        cy.get('a[href="#forms-section"]').click();
+        cy.get('#forms-section').should('be.visible');
+        
+        // Llenar formulario
+        cy.get('#name').type('Usuario Test');
+        cy.get('#email').type('test@email.com');
+        cy.get('#message').type('Mensaje de prueba');
+        
+        // Enviar formulario
+        cy.get('button[type="submit"]').click();
+        
+        // Verificar resultado
+        cy.get('.form-result').should('contain', 'Formulario enviado');
+    });
+    
+    it('debería ser responsive', () => {
+        // Test en diferentes tamaños
+        cy.viewport(320, 568); // Mobile
+        cy.get('.mobile-menu').should('be.visible');
+        
+        cy.viewport(768, 1024); // Tablet
+        cy.get('.desktop-nav').should('be.visible');
+        
+        cy.viewport(1920, 1080); // Desktop
+        cy.get('.content-section').should('be.visible');
+    });
+});</code></pre>
+            </div>
+        </section>
+
+        <!-- Sección de Responsive Design -->
+        <section id="responsive-section" class="content-section">
+            <h2>📱 Diseño Responsive</h2>
+            <div class="explanation">
+                <h3>¿Qué es el Diseño Responsive?</h3>
+                <p>El diseño responsive permite que un sitio web se adapte automáticamente a diferentes tamaños de pantalla, desde móviles hasta escritorios.</p>
+                
+                <h4>Técnicas principales:</h4>
+                <ul>
+                    <li><strong>Media Queries:</strong> Reglas CSS condicionales</li>
+                    <li><strong>Viewport Meta Tag:</strong> Control del viewport</li>
+                    <li><strong>Unidades Flexibles:</strong> %, em, rem, vw, vh</li>
+                    <li><strong>Imágenes Flexibles:</strong> max-width: 100%</li>
+                </ul>
+            </div>
+
+            <div class="demo-container">
+                <h3>Ejemplo Responsive:</h3>
+                <div class="demo-box">
+                    <div class="responsive-demo">
+                        <div class="responsive-card">Tarjeta 1</div>
+                        <div class="responsive-card">Tarjeta 2</div>
+                        <div class="responsive-card">Tarjeta 3</div>
+                    </div>
+                    <p><em>Redimensiona la ventana para ver el efecto</em></p>
+                </div>
+            </div>
+
+            <div class="code-container">
+                <h3>Código CSS - Media Queries:</h3>
+                <pre><code class="language-css">/* Estilos base para escritorio */
+.responsive-demo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Tablet - pantallas medianas */
+@media screen and (max-width: 768px) {
+    .responsive-demo {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+}
+
+/* Móvil - pantallas pequeñas */
+@media screen and (max-width: 480px) {
+    .responsive-demo {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 10px;
+    }
+    
+    .responsive-card {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
+
+/* Viewport meta tag en HTML */
+/* &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt; */</code></pre>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Guía de Desarrollo Frontend. Creado con ❤️ para aprender.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
